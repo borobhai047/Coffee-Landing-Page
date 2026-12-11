@@ -1,3 +1,19 @@
+# Coffee Shop Landing Page
+
+**Earlier academic and technical portfolio · Asfi Ahmed**
+
+A static HTML/CSS learning project for a coffee shop landing page.
+
+[HTML](index.html) · [CSS](style.css)
+
+[Back to professional portfolio](https://github.com/borobhai047)
+
+> Educational project. Historical setup instructions and dependencies have not been retested; do not treat this as production-ready software.
+
+---
+
+## Original project documentation
+
 # Coffee-landing-page
 A simple coffee shop landing page using only HTML and CSS.
 
